@@ -1,91 +1,52 @@
-# Assignment #7: Music Library API
+# Music Library Database
 
-A RESTful API for managing a music library built with Node.js, Express.js, and Sequelize ORM using SQLite database.
+A backend application built with Node.js, Sequelize, and SQLite for creating and populating a music library database. The project demonstrates database modeling, schema creation, and data seeding using a collection of classic songs.
 
-## Installation
+The project includes:
 
-1. Clone the repository
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
+- SQLite database setup
+- Sequelize data models
+- Database seeding
+- Environment variable configuration
 
-3. Create environment file:
-   ```bash
-   cp .env.example .env
-   ```
+## Features
 
-4. Set up the database:
-   ```bash
-   node database/setup.js
-   ```
+- SQLite database integration
+- Sequelize ORM model definition
+- Music track database schema
+- Automatic database and table creation
+- Bulk data seeding
+- Environment variable support with dotenv
+- Structured project organization
 
-5. Seed the database with sample data:
-   ```bash
-   node database/seed.js
-   ```
+## Technologies Used
 
-6. Start the server:
-   ```bash
-   node server.js
-   ```
+- Node.js
+- JavaScript
+- Sequelize
+- SQLite
+- dotenv
+- Git & GitHub
 
-## API Endpoints
+## 📂 Project Structure
 
-### Get All Tracks
-- **GET** `/api/tracks`
-- Returns all tracks in the database
-
-### Get Track by ID
-- **GET** `/api/tracks/:id`
-- Returns a specific track by ID
-
-### Create New Track
-- **POST** `/api/tracks`
-- Creates a new track
-- **Body:**
-  ```json
-  {
-    "songTitle": "Song Title",
-    "artistName": "Artist Name",
-    "albumName": "Album Name",
-    "genre": "Genre",
-    "duration": 180,
-    "releaseYear": 2024
-  }
-  ```
-
-### Update Track
-- **PUT** `/api/tracks/:id`
-- Updates an existing track
-- **Body:** Same as create track
-
-### Delete Track
-- **DELETE** `/api/tracks/:id`
-- Deletes a track by ID
-
-## Database Schema
-
-The `tracks` table contains the following fields:
-
-- `trackId` (INTEGER, Primary Key, Auto Increment)
-- `songTitle` (STRING, Required)
-- `artistName` (STRING, Required)
-- `albumName` (STRING, Required)
-- `genre` (STRING, Required)
-- `duration` (INTEGER, Required) - Duration in seconds
-- `releaseYear` (INTEGER, Required)
-
-## Project Structure
-
-```
-music-library-api/
-├── database/
-│   ├── setup.js    # Database setup and model definitions
-│   └── seed.js     # Sample data seeding
-├── server.js       # Main server file with API routes
-├── package.json
-├── .env            # Environment variables
+```text
+music-library-database
+│
+├── database
+│   ├── setup.js
+│   └── seed.js
+│
+├── node_modules
+│
+├── .env
 ├── .gitignore
+├── package.json
+├── package-lock.json
+├── server.js
 └── README.md
 ```
+
+## About
+
+A Node.js backend project built with Sequelize and SQLite that creates and seeds a music library database. It demonstrates database modeling, ORM usage, and environment-based configuration for backend development.
